@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Circle background -->
+    <path
+        android:fillColor="#0A2540"
+        android:pathData="M54,4C26.39,4 4,26.39 4,54C4,81.61 26.39,104 54,104C81.61,104 104,81.61 104,54C104,26.39 81.61,4 54,4Z"/>
+    <!-- Bank roof -->
+    <path
+        android:fillColor="#00D4B2"
+        android:pathData="M54,28L26,44H82L54,28Z"/>
+    <!-- Columns -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,48H36V72H30V48ZM43,48H49V72H43V48ZM59,48H65V72H59V48ZM72,48H78V72H72V48Z"/>
+    <!-- Bank Base -->
+    <path
+        android:fillColor="#00D4B2"
+        android:pathData="M24,76H84V82H24V76Z"/>
+</vector>
